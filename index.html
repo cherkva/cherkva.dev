@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cherkva: software for the Bulgarian Orthodox community</title>
+<meta name="description" content="Software projects that serve the Bulgarian Orthodox community, starting with a church calendar library for any year from 1583 to 2799.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600;700&family=Sofia+Sans+Extra+Condensed:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#240c0e);--ink:light-dark(#1d1113,#fdf0ea);--soft:light-dark(#6a5558,#d3b5ae);--line:light-dark(#e3d5d3,#54292c);
+  --band:#a8161c;--stone:light-dark(#1d1113,#0d0405);--mortar:#1d1113}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:17px/1.55 "Sofia Sans",system-ui,sans-serif}
+main{flex:1}
+h1,h2,p,dl,dd,pre,ul{margin:0;padding:0}ul{list-style:none}
+h1,h2,.brand{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:800}
+.in{max-width:1120px;width:100%;margin:auto;padding-inline:16px}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid light-dark(#0b57d0,#ffd27a);outline-offset:2px}
+header :focus-visible,footer :focus-visible{outline-color:#fff}
+header{background:var(--stone);color:#fff}
+header .in{display:flex;gap:20px;align-items:center;justify-content:space-between;padding-block:14px}
+.brand{font-size:36px;line-height:1.1}
+button,.go{font:600 16px/1.2 "Sofia Sans",system-ui,sans-serif;min-height:44px;padding:0 16px;border:0;border-radius:4px;cursor:pointer}
+button{background:#fff;color:#1d1113}
+.go{display:inline-flex;align-items:center;background:var(--band);color:#fff;text-decoration:none}.go:hover{background:#8a1116}
+.intro{padding-block:52px 44px}
+h1{max-width:17ch;font-size:clamp(44px,7vw,84px);line-height:.95;text-wrap:balance}
+.intro p{max-width:60ch;margin-top:18px;font-size:19px}
+/* Each project is a wall section: courses of plaster and brick run down its edge. */
+.project{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px 48px;padding:4px 0 8px 52px;margin-bottom:64px}
+.project::before{content:"";position:absolute;inset:0 auto 0 0;width:28px;border:1.5px solid var(--mortar);
+  background:repeating-linear-gradient(#fff 0 44px,var(--mortar) 44px 45.5px,var(--band) 45.5px 53px,var(--mortar) 53px 54.5px,var(--band) 54.5px 62px,var(--mortar) 62px 63.5px)}
+h2{font-size:clamp(38px,5vw,52px);line-height:1}
+.project>div>p{margin-top:10px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin-top:20px}
+dt{color:var(--soft)}dd{font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:24px;font-weight:600}
+.links a:not(.go){display:inline-flex;align-items:center;min-height:44px}
+pre{align-self:start;overflow-x:auto;padding:20px 22px;background:var(--stone);color:#fff;font:15px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre+pre{margin-top:4px}
+pre i{font-style:normal;color:#f6dd95}
+footer{background:var(--stone);color:#fff;font-size:15px}footer .in{padding-block:24px 30px}footer p{max-width:80ch}
+@media(max-width:820px){.intro{padding-block:32px 32px}.project{grid-template-columns:minmax(0,1fr);padding-inline-start:32px;margin-bottom:44px}.project::before{width:16px}pre{padding:16px;font-size:14px}dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:8px}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="brand" href="./" style="text-decoration:none">cherkva.dev</a>
+  <button id="lang" lang="bg">Български</button>
+</div></header>
+<main>
+<div class="in intro">
+  <h1 data-bg="Софтуер за българската православна общност">Software for the Bulgarian Orthodox community</h1>
+  <p><span data-bg="Проектите зад услугите на">The projects behind the services on</span> <a class="org" href="https://cherkva.github.io/">cherkva.org</a><span data-bg=". Всеки има собствено хранилище в">. Each one has its own repository on</span> <a href="https://github.com/cherkva">GitHub</a>.</p>
+</div>
+<div class="in">
+  <!-- One <article> per project. Copy it to add another. -->
+  <article class="project" id="calendar">
+    <div>
+      <h2 data-bg="Календар">Calendar</h2>
+      <p data-bg="Изчислява църковния календар на Българската православна църква за всяка година от 1583 до 2799: празници, светци, пости и какво се яде.">Works out the church calendar of the Bulgarian Orthodox Church for any year from 1583 to 2799: feasts, saints, fasts and what may be eaten.</p>
+      <dl>
+        <dt data-bg="Работи в">Runs in</dt><dd data-bg="уеб страници, Node.js, настолни и мобилни приложения">web pages, Node.js, desktop and mobile apps</dd>
+        <dt data-bg="Изисква">Needs</dt><dd data-bg="един файл, без зависимости и без мрежа">one file, no dependencies, no network</dd>
+        <dt data-bg="Дава">Gives</dt><dd data-bg="JavaScript обекти, JSON, .ics и текст">JavaScript objects, JSON, .ics and text</dd>
+        <dt data-bg="Езици">Languages</dt><dd data-bg="български и английски">Bulgarian and English</dd>
+        <dt data-bg="Проверен с">Checked against</dt><dd data-bg="календарите на Българската патриаршия за 2009–2026 г.">the Bulgarian Patriarchate's calendars for 2009–2026</dd>
+      </dl>
+      <div class="links">
+        <a class="go" href="https://github.com/cherkva/calendar" data-bg="Код в GitHub">Source on GitHub</a>
+        <a href="https://cherkva.github.io/calendar/" data-bg="Отвори календара">Open the calendar</a>
+        <a href="https://github.com/cherkva/calendar/issues" data-bg="Съобщи за грешка">Report a mistake</a>
+      </div>
+    </div>
+    <div>
+<pre tabindex="0"><code>const cal = require('./bg-orthodox-calendar.js');
+
+cal.pascha(2027);
+<i>// '2027-05-02'</i>
+
+cal.day('2027-03-25').fasting.level;
+<i>// 'fish'</i>
+
+cal.day('2027-08-15').title;
+<i>// { bg: 'Успение на Пресвета Богородица',
+//   en: 'Dormition of the Theotokos' }</i></code></pre>
+<pre tabindex="0"><code>node cli.js 2027 --lang en
+node cli.js 2027-03-15 2027-05-02 --ics</code></pre>
+    </div>
+  </article>
+</div>
+</main>
+<footer><div class="in">
+  <p data-bg="Независим проект, а не официален сайт на Българската православна църква.">An independent project, not an official website of the Bulgarian Orthodox Church.</p>
+</div></footer>
+<script>
+{
+const $ = s => document.querySelector(s), pages = { en: document.title, bg: 'Черква: софтуер за българската православна общност' };
+let saved; try { saved = localStorage.getItem('lang'); } catch {}
+let lang = (new URLSearchParams(location.search).get('lang') || saved) === 'bg' ? 'bg' : 'en';
+function setLang() {
+  document.documentElement.lang = lang; document.title = pages[lang];
+  document.querySelectorAll('[data-bg]').forEach(e => { e.dataset.en ??= e.textContent; e.textContent = e.dataset[lang]; });
+  $('#lang').textContent = lang === 'en' ? 'Български' : 'English'; $('#lang').lang = lang === 'en' ? 'bg' : 'en';
+  $('.org').search = '?lang=' + lang;
+  try { localStorage.setItem('lang', lang); } catch {}
+}
+$('#lang').onclick = () => { lang = lang === 'en' ? 'bg' : 'en'; setLang(); };
+setLang();
+}
+</script>
+</body>
+</html>
