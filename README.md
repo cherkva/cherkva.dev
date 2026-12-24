@@ -13,7 +13,3 @@ English text is in the page itself. The Bulgarian is in the `data-bg` attribute 
 `cherkva.dev` is set in this repository's Pages settings and in the `CNAME` file, so keep that file.
 Its DNS is at GoDaddy. Keep the two TXT records there that start with `_gh-` and `_github-pages-challenge-`:
 they are how GitHub knows the domain belongs to this organization.
-
-## When cherkva.org is connected
-
-In `index.html`, change `https://cherkva.github.io/` to `https://cherkva.org/`, including the calendar link.
