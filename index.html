@@ -72,7 +72,8 @@ footer{background:var(--stone);color:#fff;font-size:15px}footer .in{padding-bloc
       </dl>
       <div class="links">
         <a class="go" href="https://github.com/cherkva/calendar" data-bg="Код в GitHub">Source on GitHub</a>
-        <a href="https://cherkva.org/calendar/" data-bg="Отвори календара">Open the calendar</a>
+        <a class="org" href="https://cherkva.org/calendar/" data-bg="Отвори календара">Open the calendar</a>
+        <a class="org" href="https://cherkva.org/calendar/decisions/" data-bg="Решения и разлики">Decisions and differences</a>
         <a href="https://github.com/cherkva/calendar/issues" data-bg="Съобщи за грешка">Report a mistake</a>
       </div>
     </div>
@@ -100,13 +101,18 @@ node cli.js 2027-03-15 2027-05-02 --ics</code></pre>
 <script>
 {
 const $ = s => document.querySelector(s), pages = { en: document.title, bg: 'Черква: софтуер за българската православна общност' };
+// The language: ?lang= in the address, else the last choice here. Links to cherkva.org carry it along.
 let saved; try { saved = localStorage.getItem('lang'); } catch {}
-let lang = (new URLSearchParams(location.search).get('lang') || saved) === 'bg' ? 'bg' : 'en';
+const langs = [new URLSearchParams(location.search).get('lang'), saved];
+if (performance.getEntriesByType('navigation')[0]?.type !== 'navigate') langs.reverse(); // on Back or a reload the last choice is the newer one
+let lang = langs.find(l => l === 'bg' || l === 'en') || 'en';
 function setLang() {
   document.documentElement.lang = lang; document.title = pages[lang];
   document.querySelectorAll('[data-bg]').forEach(e => { e.dataset.en ??= e.textContent; e.textContent = e.dataset[lang]; });
   $('#lang').textContent = lang === 'en' ? 'Български' : 'English'; $('#lang').lang = lang === 'en' ? 'bg' : 'en';
-  $('.org').search = '?lang=' + lang;
+  document.querySelectorAll('.org').forEach(a => { a.search = '?lang=' + lang; });
+  const u = new URL(location);
+  if (u.searchParams.has('lang')) { u.searchParams.set('lang', lang); try { history.replaceState(null, '', u); } catch {} }
   try { localStorage.setItem('lang', lang); } catch {}
 }
 $('#lang').onclick = () => { lang = lang === 'en' ? 'bg' : 'en'; setLang(); };
