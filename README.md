@@ -10,6 +10,11 @@ The fonts in `fonts/` are [Sofia Sans](https://github.com/lettersoup/Sofia-Sans)
 Copy the `<article class="project">` block in `index.html` and change its text and links.
 English text is in the page itself. The Bulgarian is in the `data-bg` attribute of the same element.
 
+## Sharing
+
+The `og:` tags in `index.html` and the picture in `social/` are what Facebook and the like show beside a link.
+The picture is drawn by `social/make.js` in [cherkva/calendar](https://github.com/cherkva/calendar). Give a changed picture a new name, because Facebook keeps the old one under the old address.
+
 ## The domain
 
 `cherkva.dev` is set in this repository's Pages settings and in the `CNAME` file, so keep that file.

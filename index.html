@@ -6,6 +6,19 @@
 <meta name="color-scheme" content="light dark">
 <title>Cherkva: software for the Bulgarian Orthodox community</title>
 <meta name="description" content="Software projects that serve the Bulgarian Orthodox community: a church calendar library for any year from 1583 to 2799, and the Typikon as text with an address for every rule.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="cherkva.dev">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="bg_BG">
+<meta property="og:title" content="Cherkva: software for the Bulgarian Orthodox community">
+<meta property="og:description" content="A church calendar library for any year from 1583 to 2799, and the Typikon as text with an address for every rule. The projects behind cherkva.org.">
+<meta property="og:url" content="https://cherkva.dev/">
+<meta property="og:image" content="https://cherkva.dev/social/dev-en.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Software for the Bulgarian Orthodox community, beside a wall of stone and brick, with two lines of code">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/sofia-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/sofia-sans-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
@@ -55,12 +68,21 @@ pre+pre{margin-top:4px}
 pre i{font-style:normal;color:#f6dd95}
 footer{background:var(--stone);color:#fff;font-size:.9375rem}footer .in{padding-block:24px 30px}footer p{max-width:80ch}
 @media(max-width:51.25em){.intro{padding-block:32px 32px}.project{grid-template-columns:minmax(0,1fr);padding-inline-start:32px;margin-bottom:44px}.project::before{width:16px}pre{padding:16px;font-size:.875rem}dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:8px}}
+/* Icons: class="i i-print". They take the colour and the size of the text, and stay when a script changes the words beside them. */
+.i::before{content:"";display:inline-block;flex:none;width:1.125em;height:1.125em;margin-inline-end:.45em;vertical-align:-.19em;background:var(--ic,currentColor);-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat;forced-color-adjust:none}
+.i-globe{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.5'%3E%3Ccircle cx='8' cy='8' r='6.5'/%3E%3Cellipse cx='8' cy='8' rx='2.8' ry='6.5'/%3E%3Cpath d='M1.5 8h13'/%3E%3C/g%3E%3C/svg%3E")}
+.i-code{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23000' stroke-width='2' d='M5.3 3.5 1.3 8l4 4.5M10.7 3.5l4 4.5-4 4.5'/%3E%3C/svg%3E")}
+.i-calendar{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M3.5 1h2v1h5V1h2v1H15v3.5H1V2h2.5zM1 6.5h14V15H1zM3.5 8.5v1.7h2V8.5zm3.5 0v1.7h2V8.5zm3.5 0v1.7h2V8.5zm-7 3v1.7h2v-1.7zm3.5 0v1.7h2v-1.7z'/%3E%3C/svg%3E")}
+.i-book{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M7.3 3.7Q4.5 1.8 .8 2.3V12.9Q4.5 12.4 7.3 14.3zM8.7 3.7Q11.5 1.8 15.2 2.3V12.9Q11.5 12.4 8.7 14.3z'/%3E%3C/svg%3E")}
+.i-scales{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M7.2 1h1.6v1.4h4.7v1.5H8.8v9.6H12V15H4v-1.5h3.2V3.9H2.5V2.4h4.7zM3 4.6 5.7 10a2.7 2.3 0 0 1-5.4 0zM13 4.6 15.7 10a2.7 2.3 0 0 1-5.4 0z'/%3E%3C/svg%3E")}
+.i-link{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23000' stroke-width='1.7' d='M6 10l4-4M7 4.5l1.7-1.7a3.2 3.2 0 0 1 4.5 4.5L11.5 9M9 11.5l-1.7 1.7a3.2 3.2 0 0 1-4.5-4.5L4.5 7'/%3E%3C/svg%3E")}
+.i-flag{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M2 1h2v14H2zM5 1.8h9.5L12 5.3l2.5 3.5H5z'/%3E%3C/svg%3E")}
 </style>
 </head>
 <body>
 <header><div class="in">
   <a class="brand" href="./" style="text-decoration:none">cherkva.dev</a>
-  <button id="lang" lang="bg">Български</button>
+  <button id="lang" class="i i-globe" lang="bg">Български</button>
 </div></header>
 <main>
 <div class="in intro">
@@ -81,10 +103,10 @@ footer{background:var(--stone);color:#fff;font-size:.9375rem}footer .in{padding-
         <dt data-bg="Проверен с">Checked against</dt><dd data-bg="календарите на Българската патриаршия за 2009–2026 г.">the Bulgarian Patriarchate's calendars for 2009–2026</dd>
       </dl>
       <div class="links">
-        <a class="go" href="https://github.com/cherkva/calendar" data-bg="Код в GitHub">Source on GitHub</a>
-        <a class="org" href="https://cherkva.org/calendar/" data-bg="Отвори календара">Open the calendar</a>
-        <a class="org" href="https://cherkva.org/calendar/decisions/" data-bg="Решения и разлики">Decisions and differences</a>
-        <a href="https://github.com/cherkva/calendar/issues" data-bg="Съобщи за грешка">Report a mistake</a>
+        <a class="go i i-code" href="https://github.com/cherkva/calendar" data-bg="Код в GitHub">Source on GitHub</a>
+        <a class="org i i-calendar" href="https://cherkva.org/calendar/" data-bg="Отвори календара">Open the calendar</a>
+        <a class="org i i-scales" href="https://cherkva.org/calendar/decisions/" data-bg="Решения и разлики">Decisions and differences</a>
+        <a class="i i-flag" href="https://github.com/cherkva/calendar/issues" data-bg="Съобщи за грешка">Report a mistake</a>
       </div>
     </div>
     <div>
@@ -115,10 +137,10 @@ node cli.js 2027-03-15 2027-05-02 --ics</code></pre>
         <dt data-bg="Проверка">Checking</dt><dd data-bg="разчетен от сканирано копие с изкуствен интелект, още не е прочетен изцяло от човек">read from a scan by AI, not yet proofread in full by a person</dd>
       </dl>
       <div class="links">
-        <a class="go" href="https://github.com/cherkva/typikon" data-bg="Код в GitHub">Source on GitHub</a>
-        <a href="https://cherkva.org/typikon/" data-bg="Отвори Типика">Open the Typikon</a>
-        <a href="https://cherkva.org/typikon/addresses.txt" data-bg="Всички адреси">All addresses</a>
-        <a href="https://github.com/cherkva/typikon/issues" data-bg="Съобщи за грешка">Report a mistake</a>
+        <a class="go i i-code" href="https://github.com/cherkva/typikon" data-bg="Код в GitHub">Source on GitHub</a>
+        <a class="i i-book" href="https://cherkva.org/typikon/" data-bg="Отвори Типика">Open the Typikon</a>
+        <a class="i i-link" href="https://cherkva.org/typikon/addresses.txt" data-bg="Всички адреси">All addresses</a>
+        <a class="i i-flag" href="https://github.com/cherkva/typikon/issues" data-bg="Съобщи за грешка">Report a mistake</a>
       </div>
     </div>
     <div>
