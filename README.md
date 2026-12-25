@@ -9,6 +9,9 @@ The fonts in `fonts/` are [Sofia Sans](https://github.com/lettersoup/Sofia-Sans)
 
 Copy the `<article class="project">` block in `index.html` and change its text and links.
 English text is in the page itself. The Bulgarian is in the `data-bg` attribute of the same element.
+State a licence only when the project's repository has one.
+
+GitHub Pages shows `404.html` for a wrong address at any depth, so its links begin with `/`.
 
 ## Sharing
 
