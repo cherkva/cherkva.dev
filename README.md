@@ -3,6 +3,8 @@
 The developer website: the software projects that serve the Bulgarian Orthodox community.
 One static page, in English with a Bulgarian switch. There is no build step.
 
+The fonts in `fonts/` are [Sofia Sans](https://github.com/lettersoup/Sofia-Sans), unchanged, under the [SIL Open Font License](fonts/OFL.txt).
+
 ## Adding a project
 
 Copy the `<article class="project">` block in `index.html` and change its text and links.
