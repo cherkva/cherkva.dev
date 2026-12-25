@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cherkva: software for the Bulgarian Orthodox community</title>
-<meta name="description" content="Software projects that serve the Bulgarian Orthodox community, starting with a church calendar library for any year from 1583 to 2799.">
+<meta name="description" content="Software projects that serve the Bulgarian Orthodox community: a church calendar library for any year from 1583 to 2799, and the Typikon as text with an address for every rule.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600;700&family=Sofia+Sans+Extra+Condensed:wght@600;800&display=swap">
@@ -20,7 +20,7 @@ h1,h2,.brand{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;
 .in{max-width:1120px;width:100%;margin:auto;padding-inline:16px}
 a{color:inherit;text-underline-offset:3px}
 :focus-visible{outline:3px solid light-dark(#0b57d0,#ffd27a);outline-offset:2px}
-header :focus-visible,footer :focus-visible{outline-color:#fff}
+header :focus-visible,pre :focus-visible,footer :focus-visible{outline-color:#fff}
 header{background:var(--stone);color:#fff}
 header .in{display:flex;gap:20px;align-items:center;justify-content:space-between;padding-block:14px}
 .brand{font-size:36px;line-height:1.1}
@@ -91,6 +91,40 @@ cal.day('2027-08-15').title;
 //   en: 'Dormition of the Theotokos' }</i></code></pre>
 <pre tabindex="0"><code>node cli.js 2027 --lang en
 node cli.js 2027-03-15 2027-05-02 --ics</code></pre>
+    </div>
+  </article>
+  <article class="project" id="typikon">
+    <div>
+      <h2 data-bg="Типик">Typikon</h2>
+      <p data-bg="Редът на богослужението за всеки празник и всеки случай, в който той може да се падне, по изданието на Св. Синод от 1980 г. Текстът е в Markdown, а скриптовете до него го превръщат в сайт.">The order of services for every feast and every case it can fall on, from the 1980 edition of the Holy Synod. The text is Markdown, and the scripts beside it turn it into a website.</p>
+      <dl>
+        <dt data-bg="Формат">Format</dt><dd data-bg="Markdown файлове по части и по месеци">Markdown files by part and by month</dd>
+        <dt data-bg="Адреси">Addresses</dt><dd data-bg="постоянен адрес за всяко правило и всеки абзац">a permanent one for every rule and paragraph</dd>
+        <dt data-bg="Изисква">Needs</dt><dd data-bg="Node.js, само за да се сглоби сайтът">Node.js, only to build the website</dd>
+        <dt data-bg="Език">Language</dt><dd data-bg="български, с цитати на църковнославянски">Bulgarian, with quotations in Church Slavonic</dd>
+        <dt data-bg="Проверка">Checking</dt><dd data-bg="разчетен от сканирано копие с изкуствен интелект, още не е прочетен изцяло от човек">read from a scan by AI, not yet proofread in full by a person</dd>
+      </dl>
+      <div class="links">
+        <a class="go" href="https://github.com/cherkva/typikon" data-bg="Код в GitHub">Source on GitHub</a>
+        <a href="https://cherkva.org/typikon/" data-bg="Отвори Типика">Open the Typikon</a>
+        <a href="https://cherkva.org/typikon/addresses.txt" data-bg="Всички адреси">All addresses</a>
+        <a href="https://github.com/cherkva/typikon/issues" data-bg="Съобщи за грешка">Report a mistake</a>
+      </div>
+    </div>
+    <div>
+<pre tabindex="0"><code>https://cherkva.org/typikon
+
+<a href="https://cherkva.org/typikon/may/21/#3-liturgy">/may/21/#3-liturgy</a>
+<i data-bg="// 21 май, т. 3, литургия">// 21 May, case 3, Liturgy</i>
+
+<a href="https://cherkva.org/typikon/pentecostarion/blind-man/#matins">/pentecostarion/blind-man/#matins</a>
+<i data-bg="// Неделя на слепия, утреня">// Sunday of the Blind Man, Matins</i>
+
+<a href="https://cherkva.org/typikon/page/151/">/page/151/</a>
+<i data-bg="// с. 151 от печатната книга">// page 151 of the printed book</i></code></pre>
+<pre tabindex="0"><code><i data-bg="// Календарът избира случая за годината">// The calendar picks the case for the year</i>
+cal.day('2027-05-21').typikon[0].url;
+<i>// 'https://cherkva.org/typikon/may/21/#3'</i></code></pre>
     </div>
   </article>
 </div>
