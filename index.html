@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Cherkva: software for the Bulgarian Orthodox community</title>
-<meta name="description" content="Software projects that serve the Bulgarian Orthodox community: a church calendar library for any year from 1583 to 2799, and the Typikon as text with an address for every rule.">
+<meta name="description" content="Software projects that serve the Bulgarian Orthodox community: a church calendar library for any year from 1583 to 2799, and the Typikon and the Apostle as text with an address for every rule and reading.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="cherkva.dev">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="bg_BG">
 <meta property="og:title" content="Cherkva: software for the Bulgarian Orthodox community">
-<meta property="og:description" content="A church calendar library for any year from 1583 to 2799, and the Typikon as text with an address for every rule. The projects behind cherkva.org.">
+<meta property="og:description" content="A church calendar library for any year from 1583 to 2799, and the Typikon and the Apostle as text with an address for every rule and reading. The projects behind cherkva.org.">
 <meta property="og:url" content="https://cherkva.dev/">
 <meta property="og:image" content="https://cherkva.dev/social/dev-en.png">
 <meta property="og:image:type" content="image/png">
@@ -159,6 +159,42 @@ node cli.js 2027-03-15 2027-05-02 --ics</code></pre>
 <pre tabindex="0" role="region" aria-label="Example with the calendar" data-bg-label="Пример с календара"><code><i data-bg="// Календарът избира случая за годината">// The calendar picks the case for the year</i>
 cal.day('2027-05-21').typikon[0].url;
 <i>// 'https://cherkva.org/typikon/may/21/#3'</i></code></pre>
+    </div>
+  </article>
+  <article class="project" id="apostol">
+    <div>
+      <h2 data-bg="Апостол">Apostle</h2>
+      <p data-bg="Апостолските четива за всеки ден от годината с прокимените, по изданието на Св. Синод от 1926 г. с днешен правопис. Текстът е в Markdown, а скриптовете до него го превръщат в сайт с търсене.">The Epistle readings for every day of the year with their prokeimena, from the 1926 edition of the Holy Synod in today's spelling. The text is Markdown, and the scripts beside it turn it into a website with a search.</p>
+      <dl>
+        <dt data-bg="Формат">Format</dt><dd data-bg="Markdown файлове по части и по месеци">Markdown files by part and by month</dd>
+        <dt data-bg="Адреси">Addresses</dt><dd data-bg="постоянен адрес за всеки ден, седмица и печатна страница">a permanent one for every day, week and printed page</dd>
+        <dt data-bg="Изисква">Needs</dt><dd data-bg="Node.js, само за да се сглоби сайтът">Node.js, only to build the website</dd>
+        <dt data-bg="Език">Language</dt><dd data-bg="български">Bulgarian</dd>
+        <dt data-bg="Проверка">Checking</dt><dd data-bg="разчетен от сканирано копие с програма и изкуствен интелект и сравнен със синодалния текст на Библията, още не е прочетен изцяло от човек">read from a scan by software and AI and compared with the Synod's Bible text, not yet proofread in full by a person</dd>
+      </dl>
+      <div class="links">
+        <a class="go i i-code" href="https://github.com/cherkva/apostol" data-bg="Код в GitHub">Source on GitHub</a>
+        <a class="i i-book" href="https://cherkva.org/apostol/" data-bg="Отвори Апостола">Open the Apostle</a>
+        <a class="i i-link" href="https://cherkva.org/apostol/readings.txt" data-bg="Всички четива">All readings</a>
+        <a class="i i-flag" href="https://github.com/cherkva/apostol/issues" data-bg="Съобщи за грешка">Report a mistake</a>
+      </div>
+    </div>
+    <div>
+<pre tabindex="0" role="region" aria-label="Examples of addresses" data-bg-label="Примери за адреси"><code>https://cherkva.org/apostol
+
+<a href="https://cherkva.org/apostol/december/6/">/december/6/</a>
+<i data-bg="// 6 декември, Никулден">// 6 December, St Nicholas</i>
+
+<a href="https://cherkva.org/apostol/triodion/great-friday/#vespers">/triodion/great-friday/#vespers</a>
+<i data-bg="// Велики петък, вечерня">// Great Friday, Vespers</i>
+
+<a href="https://cherkva.org/apostol/page/424/">/page/424/</a>
+<i data-bg="// с. 424 от печатната книга">// page 424 of the printed book</i></code></pre>
+<pre tabindex="0" role="region" aria-label="Example with the calendar" data-bg-label="Пример с календара"><code><i data-bg="// Календарът избира четивата за деня">// The calendar picks the readings of the day</i>
+cal.day('2027-12-06').apostle[0];
+<i>// { bg: 'Апостол, 6 декември: Евр. 13, 17–21',
+//   en: 'Apostle, 6 December: Heb. 13:17–21',
+//   url: 'https://cherkva.org/apostol/december/6/' }</i></code></pre>
     </div>
   </article>
 </div>
